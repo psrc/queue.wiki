@@ -10,6 +10,8 @@
 
 5. Install Rsync for Windows - xx
 
+* Set up SSH for keyless copies
+
 ## Setup and Configuration
 
 ## Testing
